@@ -7,6 +7,7 @@ title: ML/AI Research
 
 # Publications 
 **2026**
+- *Token Tells: Prompt Tokens That Copy a Steering Vector Need Its Direction* Aniket Ghosh, Mohamed Amine Merzouk, Adam Oberman[arxiv](https://arxiv.org/html/2611.36832)
 - *Efficient Safety Alignment of Language Models via Latent Personality
  Traits* Mohamed Amine Merzouk, Nolan Smyth, Damiano Fornasiere, Linh Le, David
  Williams-King, Adam Oberman [arxiv](https://arxiv.org/abs/2607.07918) Accepted at [COLM 2026](https://colmweb.org/) 
