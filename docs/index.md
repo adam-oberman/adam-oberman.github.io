@@ -67,10 +67,6 @@ deep learning and on numerical methods for nonlinear PDEs and optimal transport.
 - Kilian Fatras (postdoc) → Research Scientist, Dreamfold.ai
 - Linh Le (postdoc, AI Safety researcher at Lida Safety)
 
-
-**Prospective students and postdocs:** I'm looking for people interested in AI alignment and the mathematics of AI risk. Email me with a CV and a short statement of interest.
-
-
 ## About 
 <img src="Adam3.jpeg" alt="Adam Oberman Photo" width="240"/>
 
